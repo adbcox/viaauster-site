@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="icons/mark.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/icon-180.png">
+<style>
+@font-face{font-family:'Archivo';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/archivo-400.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/archivo-500.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/archivo-600.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/archivo-700.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:800;font-display:swap;src:url('fonts/archivo-800.woff2') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/jetbrains-mono-400.woff2') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/jetbrains-mono-500.woff2') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/jetbrains-mono-600.woff2') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/jetbrains-mono-700.woff2') format('woff2');}
+</style>
+<style>
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; background:#F4F4F2; }
+  ::selection{ background:#BF5A2E; color:#F6F3EE; }
+  a{ color:inherit; }
+  @media (max-width: 860px){
+    div[style*="padding: 20px 64px"]{ padding:16px 28px !important; }
+    div[style*="padding: 0px 64px"]{ padding:0 28px !important; }
+    div[style*="grid-template-columns: 220px 1fr"]{ grid-template-columns:1fr !important; gap:18px !important; }
+    div[style*="grid-template-columns: repeat(2, 1fr)"]{ grid-template-columns:1fr !important; }
+    div[style*="gap: 38px"]{ gap:18px 20px !important; flex-wrap:wrap !important; }
+    div[data-screen-label="SpokeHero"] h1{ font-size:clamp(34px,9vw,56px) !important; line-height:1.05 !important; }
+    div[data-screen-label="SpokeHero"] > div:first-child{ flex-wrap:wrap !important; gap:14px 20px !important; }
+    div[data-screen-label="SpokeHero"] > div:first-child > div:first-child{ flex:0 0 auto !important; }
+  }
+  @media (max-width: 520px){
+    div[style*="padding: 96px 64px"]{ padding:52px 20px !important; }
+    div[style*="padding: 110px 64px"]{ padding:56px 20px !important; }
+    div[style*="padding: 0px 64px"]{ padding:0 20px !important; }
+    div[style*="padding: 20px 64px"]{ padding:14px 20px !important; }
+  }
+</style>
+<style>
+@media (max-width:860px){
+  div[style*="grid-template-columns"]{grid-template-columns:1fr!important;}
+  div[style*="max-width:1400px"]{padding-left:28px!important;padding-right:28px!important;}
+  div[style*="gap:38px"]{gap:16px 20px!important;flex-wrap:wrap!important;}
+  div[style*="align-items:flex-end"]{flex-direction:column!important;align-items:flex-start!important;gap:24px!important;}
+  div[data-screen-label] h1{font-size:clamp(32px,8vw,58px)!important;line-height:1.1!important;}
+}
+@media (max-width:520px){
+  div[style*="max-width:1400px"]{padding-left:20px!important;padding-right:20px!important;}
+}
+</style>
+</head>
+<body>
+<div style="font-family:'Archivo',sans-serif; color:#3A352F; background:#F4F4F2; -webkit-font-smoothing:antialiased;">
+
+  <!-- ===== GRAPHITE HEADER ===== -->
+  <div data-screen-label="SpokeHero" style="background:#222222; color:#F6F3EE;">
+    <div style="max-width:1400px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; padding:20px 64px; border-bottom:1px solid #383634;">
+      <a href="Via%20Auster%20-%20Website.html" style="display:flex; align-items:center; gap:13px; text-decoration:none;">
+        <svg width="18" height="34" viewBox="0 0 26 50" fill="none"><polyline points="6,46 6,31 20,17 20,4" stroke="#BF5A2E" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="6" cy="46" r="3.8" fill="#BF5A2E"/><circle cx="20" cy="4" r="3.8" fill="#BF5A2E"/></svg>
+        <div style="font-size:16px; font-weight:700; letter-spacing:0.04em; color:#F6F3EE;">VIA AUSTER</div>
+      </a>
+      <div style="display:flex; gap:38px; font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#9A938A;">
+        <a href="Via%20Auster%20-%20Website.html" style="text-decoration:none;">Home</a>
+        <a href="Via%20Auster%20-%20Capabilities.html" style="text-decoration:none; color:#F6F3EE;">Capabilities</a>
+        <a href="Via%20Auster%20-%20Experience.html" style="text-decoration:none;">Experience</a>
+        <a href="Via%20Auster%20-%20Contact.html" style="text-decoration:none;">Contact</a>
+      </div>
+    </div>
+    <div style="max-width:1400px; margin:0 auto; padding:0 64px;">
+      <div style="padding:64px 0 72px;">
+        <a href="Via%20Auster%20-%20Capability%20-%20Smart-Building.html" style="font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.1em; text-transform:uppercase; color:#9A938A; text-decoration:none;">&larr; Smart Building &amp; Hospitality</a>
+        <div style="font-family:'JetBrains Mono',monospace; font-size:16px; font-weight:500; letter-spacing:0.16em; text-transform:uppercase; color:#BF5A2E; margin:36px 0 0;">In-Room Controls</div>
+        <h1 style="margin:24px 0 36px; font-size:clamp(44px,5.6vw,82px); line-height:1.04; font-weight:500; letter-spacing:-0.04em; color:#F6F3EE; max-width:16ch;">The control the guest actually touches.</h1>
+        <p style="margin:0; font-size:19px; line-height:1.6; color:#C9C2B8; max-width:60ch;">The keypads, panels, and thermostats in a guest room &mdash; sourced direct from the manufacturer that builds them, and finished to your brand. One maker, your label, made to order.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== THE IDEA ===== -->
+  <div style="max-width:1400px; margin:0 auto; padding:72px 64px; border-bottom:1px solid #E0DDD6;">
+    <div style="display:grid; grid-template-columns:220px 1fr; gap:56px; align-items:baseline;">
+      <div style="font-family:'JetBrains Mono',monospace; font-size:13px; letter-spacing:0.12em; text-transform:uppercase; color:#BF5A2E;">The idea</div>
+      <div>
+        <p style="margin:0; font-size:clamp(23px,2.6vw,32px); line-height:1.34; font-weight:500; letter-spacing:-0.02em; color:#2A251F; max-width:32ch; text-wrap:balance;">A guest should never have to learn the room.</p>
+        <p style="margin:28px 0 0; font-size:17px; line-height:1.64; color:#6F6860; max-width:62ch;">The panel reads at a glance &mdash; lighting, climate, curtains, service &mdash; with icons anyone understands and no instructions. That ease is engineered, and it is the difference between a room that feels considered and one that frustrates.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== WHAT'S INCLUDED ===== -->
+  <div style="max-width:1400px; margin:0 auto; padding:72px 64px; border-bottom:1px solid #E0DDD6;">
+    <div style="font-family:'JetBrains Mono',monospace; font-size:13px; letter-spacing:0.12em; text-transform:uppercase; color:#BF5A2E; margin-bottom:48px;">What's included</div>
+    <div style="display:grid; grid-template-columns:repeat(2, 1fr); column-gap:64px; row-gap:48px;">
+      <div style="border-top:2px solid #BF5A2E; padding-top:22px;">
+        <div style="font-size:21px; font-weight:600; letter-spacing:-0.015em; color:#2A251F; margin-bottom:12px;">Keypads</div>
+        <p style="margin:0; font-size:16px; line-height:1.6; color:#6F6860;">Machined metal or glass, softly backlit, in one-to-eight-button layouts, horizontal or vertical &mdash; controlling lighting, HVAC, curtains, and guest services.</p>
+      </div>
+      <div style="border-top:2px solid #BF5A2E; padding-top:22px;">
+        <div style="font-size:21px; font-weight:600; letter-spacing:-0.015em; color:#2A251F; margin-bottom:12px;">Thermostats</div>
+        <p style="margin:0; font-size:16px; line-height:1.6; color:#6F6860;">Integrated climate control, occupancy-aware, matched to the same panel family so the room reads as one piece.</p>
+      </div>
+      <div style="border-top:2px solid #BF5A2E; padding-top:22px;">
+        <div style="font-size:21px; font-weight:600; letter-spacing:-0.015em; color:#2A251F; margin-bottom:12px;">Bedside &amp; desk panels</div>
+        <p style="margin:0; font-size:16px; line-height:1.6; color:#6F6860;">Extended layouts with international power sockets and USB fast charging built in &mdash; one refined surface instead of a cluster of fittings.</p>
+      </div>
+      <div style="border-top:2px solid #BF5A2E; padding-top:22px;">
+        <div style="font-size:21px; font-weight:600; letter-spacing:-0.015em; color:#2A251F; margin-bottom:12px;">Proximity &amp; night light</div>
+        <p style="margin:0; font-size:16px; line-height:1.6; color:#6F6860;">Far-field sensing that wakes the panel as a guest approaches, and a built-in motion night light that removes separate wiring, sensors, and fixtures.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MADE TO ORDER (the white-label spine) ===== -->
+  <div style="max-width:1400px; margin:0 auto; padding:72px 64px; border-bottom:1px solid #E0DDD6;">
+    <div style="display:grid; grid-template-columns:220px 1fr; gap:56px; align-items:baseline;">
+      <div style="font-family:'JetBrains Mono',monospace; font-size:13px; letter-spacing:0.12em; text-transform:uppercase; color:#BF5A2E;">Made to order</div>
+      <div>
+        <p style="margin:0; font-size:clamp(22px,2.4vw,30px); line-height:1.4; font-weight:500; letter-spacing:-0.018em; color:#2A251F; max-width:40ch; text-wrap:balance;">The same core electronics, finished to your brand.</p>
+        <p style="margin:28px 0 0; font-size:17px; line-height:1.64; color:#6F6860; max-width:62ch;">Metal or glass; hundreds of finishes and colors; your typography and language; your icon set, or a bespoke one drawn to your identity; the socket standard your region needs. This is the white-label reality behind most branded room hardware &mdash; one manufacturer builds it, and Via Auster has it built as yours.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CLOSING / CROSS-LINK + FOOTER ===== -->
+  <div style="background:#222222; color:#F6F3EE;">
+    <div style="max-width:1400px; margin:0 auto; padding:88px 64px;">
+      <div style="display:grid; grid-template-columns:220px 1fr; gap:56px;">
+        <div style="font-family:'JetBrains Mono',monospace; font-size:13px; letter-spacing:0.12em; text-transform:uppercase; color:#BF5A2E;">&mdash;<br><span style="color:#F6F3EE;">Bring us a room</span></div>
+        <div>
+          <p style="margin:0 0 44px; font-size:clamp(24px,3vw,38px); line-height:1.28; font-weight:500; letter-spacing:-0.025em; max-width:26ch; color:#F6F3EE; text-wrap:balance;">Building a room program? Send the spec and the look &mdash; we'll have it made.</p>
+          <div style="display:flex; gap:40px; flex-wrap:wrap; align-items:center;">
+            <a href="Via%20Auster%20-%20Website.html#contact" style="display:inline-block; font-family:'JetBrains Mono',monospace; font-size:14px; letter-spacing:0.04em; color:#F6F3EE; text-decoration:none; border-bottom:2px solid #BF5A2E; padding-bottom:6px;">Start a conversation &rarr;</a>
+            <a href="Via%20Auster%20-%20Capability%20-%20Smart-Building.html" style="display:inline-block; font-family:'JetBrains Mono',monospace; font-size:14px; letter-spacing:0.04em; color:#9A938A; text-decoration:none;">Smart Building &amp; Hospitality</a>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:40px; margin-top:64px; padding-top:32px; border-top:1px solid #383634;">
+        <div style="display:flex; align-items:flex-start; gap:13px;">
+          <svg width="16" height="31" viewBox="0 0 26 50" fill="none"><polyline points="6,46 6,31 20,17 20,4" stroke="#BF5A2E" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="6" cy="46" r="3.8" fill="#BF5A2E"/><circle cx="20" cy="4" r="3.8" fill="#BF5A2E"/></svg>
+          <div>
+            <div style="font-size:14px; font-weight:700; letter-spacing:0.04em;">VIA AUSTER</div>
+            <div style="font-family:'JetBrains Mono',monospace; font-size:11px; color:#9A938A; margin-top:3px;">Via Auster &mdash; the southern way</div>
+          </div>
+        </div>
+        <div style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.04em; color:#9A938A; text-align:right;">Roots in the Southern U.S.<br>Manufacturing in Southern China</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

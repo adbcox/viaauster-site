@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="icons/mark.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/icon-180.png">
+<style>
+@font-face{font-family:'Archivo';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/archivo-400.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/archivo-500.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/archivo-600.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/archivo-700.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:800;font-display:swap;src:url('fonts/archivo-800.woff2') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/jetbrains-mono-400.woff2') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/jetbrains-mono-500.woff2') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/jetbrains-mono-600.woff2') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/jetbrains-mono-700.woff2') format('woff2');}
+</style>
+<style>
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; background:#F4F4F2; }
+  ::selection{ background:#BF5A2E; color:#F6F3EE; }
+  a{ color:inherit; }
+  @media (max-width: 860px){
+    div[style*="padding: 20px 64px"]{ padding:16px 28px !important; }
+    div[style*="padding: 0px 64px"]{ padding:0 28px !important; }
+    div[style*="grid-template-columns: 220px 1fr"]{ grid-template-columns:1fr !important; gap:18px !important; }
+    div[style*="grid-template-columns: repeat(2, 1fr)"]{ grid-template-columns:1fr !important; }
+    div[style*="gap: 38px"]{ gap:18px 20px !important; flex-wrap:wrap !important; }
+    div[data-screen-label="SpokeHero"] h1{ font-size:clamp(34px,9vw,56px) !important; line-height:1.1 !important; }
+    div[data-screen-label="SpokeHero"] > div:first-child{ flex-wrap:wrap !important; gap:14px 20px !important; }
+    div[data-screen-label="SpokeHero"] > div:first-child > div:first-child{ flex:0 0 auto !important; }
+  }
+  @media (max-width: 520px){
+    div[style*="padding: 72px 64px"]{ padding:52px 20px !important; }
+    div[style*="padding: 88px 64px"]{ padding:56px 20px !important; }
+    div[style*="padding: 0px 64px"]{ padding:0 20px !important; }
+    div[style*="padding: 20px 64px"]{ padding:14px 20px !important; }
+  }
+</style>
+<style>
+@media (max-width:860px){
+  div[style*="grid-template-columns"]{grid-template-columns:1fr!important;}
+  div[style*="max-width:1400px"]{padding-left:28px!important;padding-right:28px!important;}
+  div[style*="gap:38px"]{gap:16px 20px!important;flex-wrap:wrap!important;}
+  div[style*="align-items:flex-end"]{flex-direction:column!important;align-items:flex-start!important;gap:24px!important;}
+  div[data-screen-label] h1{font-size:clamp(32px,8vw,58px)!important;line-height:1.1!important;}
+}
+@media (max-width:520px){
+  div[style*="max-width:1400px"]{padding-left:20px!important;padding-right:20px!important;}
+}
+</style>
+</head>
+<body>
+<div style="font-family:'Archivo','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif; color:#3A352F; background:#F4F4F2; -webkit-font-smoothing:antialiased;">
+
+  <div data-screen-label="SpokeHero" style="background:#222222; color:#F6F3EE;">
+    <div style="max-width:1400px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; padding:20px 64px; border-bottom:1px solid #383634;">
+      <a href="Via%20Auster%20-%20Website%20(ZH).html" style="display:flex; align-items:center; gap:13px; text-decoration:none;">
+        <svg width="18" height="34" viewBox="0 0 26 50" fill="none"><polyline points="6,46 6,31 20,17 20,4" stroke="#BF5A2E" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="6" cy="46" r="3.8" fill="#BF5A2E"/><circle cx="20" cy="4" r="3.8" fill="#BF5A2E"/></svg>
+        <div style="font-size:16px; font-weight:700; letter-spacing:0.04em; color:#F6F3EE;">VIA AUSTER</div>
+      </a>
+      <div style="display:flex; align-items:center; gap:38px; font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:13px; letter-spacing:0.06em; color:#9A938A;">
+        <a href="Via%20Auster%20-%20Website%20(ZH).html" style="text-decoration:none;">首页</a>
+        <a href="Via%20Auster%20-%20Capabilities%20(ZH).html" style="text-decoration:none;">解决方案</a>
+        <a href="Via%20Auster%20-%20Experience%20(ZH).html" style="text-decoration:none;">经验</a>
+        <a href="Via%20Auster%20-%20Contact%20(ZH).html" style="text-decoration:none;">联系</a>
+        <span style="display:inline-flex; gap:8px; padding-left:18px; border-left:1px solid #383634; font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.06em;"><a href="Via%20Auster%20-%20MV%20-%20Power%20Components.html" style="text-decoration:none; color:#9A938A;">EN</a><span style="color:#BF5A2E;">中文</span></span>
+      </div>
+    </div>
+    <div style="max-width:1400px; margin:0 auto; padding:0 64px;">
+      <div style="padding:64px 0 72px;">
+        <a href="Via%20Auster%20-%20Capability%20-%20Mid-Voltage%20(ZH).html" style="font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:13px; letter-spacing:0.08em; color:#9A938A; text-decoration:none;">&larr; 中压与开关柜</a>
+        <div style="font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:16px; font-weight:500; letter-spacing:0.16em; color:#BF5A2E; margin:36px 0 0;">电力元件与组件</div>
+        <h1 style="margin:24px 0 36px; font-size:clamp(40px,5.4vw,78px); line-height:1.12; font-weight:500; letter-spacing:-0.02em; color:#F6F3EE; max-width:16ch;">柜内的那些部件，直供。</h1>
+        <p style="margin:0; font-size:19px; line-height:1.75; color:#C9C2B8; max-width:50ch;">开关柜与配电内部的各类元件，可单独供应。当您自行搭建、扩容或维护成套设备时，直接采购这些内部部件。</p>
+      </div>
+    </div>
+  </div>
+
+  <div style="max-width:1400px; margin:0 auto; padding:72px 64px; border-bottom:1px solid #E0DDD6;">
+    <div style="display:grid; grid-template-columns:220px 1fr; gap:56px; align-items:baseline;">
+      <div style="font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:14px; letter-spacing:0.1em; color:#BF5A2E;">核心理念</div>
+      <div>
+        <p style="margin:0; font-size:clamp(23px,2.6vw,32px); line-height:1.5; font-weight:500; letter-spacing:-0.01em; color:#2A251F; max-width:30ch; text-wrap:balance;">并非每项工作都需要一整套成套设备。</p>
+        <p style="margin:28px 0 0; font-size:17px; line-height:1.75; color:#6F6860; max-width:54ch;">有时您是在扩容一面配电柜、更换损坏的部件，或自行搭建面板，需要以公道价格拿到内部元件。装入成品成套设备的那些元件，同样可单独供应，由制造商直接发货。</p>
+      </div>
+    </div>
+  </div>
+
+  <div style="max-width:1400px; margin:0 auto; padding:72px 64px; border-bottom:1px solid #E0DDD6;">
+    <div style="font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:14px; letter-spacing:0.1em; color:#BF5A2E; margin-bottom:48px;">涵盖内容</div>
+    <div style="display:grid; grid-template-columns:repeat(2, 1fr); column-gap:64px; row-gap:48px;">
+      <div style="border-top:2px solid #BF5A2E; padding-top:22px;">
+        <div style="font-size:21px; font-weight:600; letter-spacing:-0.01em; color:#2A251F; margin-bottom:12px;">母线与支撑</div>
+        <p style="margin:0; font-size:16px; line-height:1.75; color:#6F6860;">母线系统及固定它们的绝缘子与支撑件，额定值与所服务的成套设备相匹配。</p>
+      </div>
+      <div style="border-top:2px solid #BF5A2E; padding-top:22px;">
+        <div style="font-size:21px; font-weight:600; letter-spacing:-0.01em; color:#2A251F; margin-bottom:12px;">无功补偿</div>
+        <p style="margin:0; font-size:16px; line-height:1.75; color:#6F6860;">电容器、电抗器与补偿元件，用于搭建或扩容一套补偿方案。</p>
+      </div>
+      <div style="border-top:2px solid #BF5A2E; padding-top:22px;">
+        <div style="font-size:21px; font-weight:600; letter-spacing:-0.01em; color:#2A251F; margin-bottom:12px;">开关与保护</div>
+        <p style="margin:0; font-size:16px; line-height:1.75; color:#6F6860;">接触器、断路器与保护装置，用于面板或配电柜的内部。</p>
+      </div>
+      <div style="border-top:2px solid #BF5A2E; padding-top:22px;">
+        <div style="font-size:21px; font-weight:600; letter-spacing:-0.01em; color:#2A251F; margin-bottom:12px;">计量与控制元件</div>
+        <p style="margin:0; font-size:16px; line-height:1.75; color:#6F6860;">互感器、仪表与控制元件，让一套配电搭建得以完整。</p>
+      </div>
+    </div>
+  </div>
+
+  <div style="max-width:1400px; margin:0 auto; padding:72px 64px; border-bottom:1px solid #E0DDD6;">
+    <div style="display:grid; grid-template-columns:220px 1fr; gap:56px; align-items:baseline;">
+      <div style="font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:14px; letter-spacing:0.1em; color:#BF5A2E;">按规格打造</div>
+      <div>
+        <p style="margin:0; font-size:clamp(22px,2.4vw,30px); line-height:1.5; font-weight:500; letter-spacing:-0.01em; color:#2A251F; max-width:38ch; text-wrap:balance;">与您正在搭建或扩容的成套设备相匹配。</p>
+        <p style="margin:28px 0 0; font-size:17px; line-height:1.75; color:#6F6860; max-width:54ch;">额定值、规格与标准，均与所装入的设备相匹配，可按元件或子组件供应。直接向制造商采购，并按工作所需的批量。</p>
+      </div>
+    </div>
+  </div>
+
+  <div style="background:#222222; color:#F6F3EE;">
+    <div style="max-width:1400px; margin:0 auto; padding:88px 64px;">
+      <div style="display:grid; grid-template-columns:220px 1fr; gap:56px;">
+        <div style="font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:13px; letter-spacing:0.1em; color:#BF5A2E;">&mdash;<br><span style="color:#F6F3EE;">把清单发来</span></div>
+        <div>
+          <p style="margin:0 0 44px; font-size:clamp(23px,3vw,36px); line-height:1.45; font-weight:500; letter-spacing:-0.01em; max-width:24ch; color:#F6F3EE; text-wrap:balance;">在搭建或扩容成套设备？把元件清单发来，我们直接采购。</p>
+          <div style="display:flex; gap:40px; flex-wrap:wrap; align-items:center;">
+            <a href="Via%20Auster%20-%20Website%20(ZH).html#contact" style="display:inline-block; font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:14px; letter-spacing:0.04em; color:#F6F3EE; text-decoration:none; border-bottom:2px solid #BF5A2E; padding-bottom:6px;">开始对话 &rarr;</a>
+            <a href="Via%20Auster%20-%20Capability%20-%20Mid-Voltage%20(ZH).html" style="display:inline-block; font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:14px; letter-spacing:0.04em; color:#9A938A; text-decoration:none;">中压与开关柜</a>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:40px; margin-top:64px; padding-top:32px; border-top:1px solid #383634;">
+        <div style="display:flex; align-items:flex-start; gap:13px;">
+          <svg width="16" height="31" viewBox="0 0 26 50" fill="none"><polyline points="6,46 6,31 20,17 20,4" stroke="#BF5A2E" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="6" cy="46" r="3.8" fill="#BF5A2E"/><circle cx="20" cy="4" r="3.8" fill="#BF5A2E"/></svg>
+          <div>
+            <div style="font-size:14px; font-weight:700; letter-spacing:0.04em;">VIA AUSTER</div>
+            <div style="font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:12px; color:#9A938A; margin-top:3px;">Via Auster — 南向之道</div>
+          </div>
+        </div>
+        <div style="font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:12px; letter-spacing:0.04em; color:#9A938A; text-align:right;">根植美国南方<br>制造于中国南方</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

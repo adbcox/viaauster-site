@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="icons/mark.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/icon-180.png">
+<style>
+@font-face{font-family:'Archivo';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/archivo-400.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/archivo-500.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/archivo-600.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/archivo-700.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:800;font-display:swap;src:url('fonts/archivo-800.woff2') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/jetbrains-mono-400.woff2') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/jetbrains-mono-500.woff2') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/jetbrains-mono-600.woff2') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/jetbrains-mono-700.woff2') format('woff2');}
+</style>
+<style>
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; background:#F4F4F2; }
+  ::selection{ background:#BF5A2E; color:#F6F3EE; }
+  a{ color:inherit; }
+  .cat-card{ display:block; text-decoration:none; transition:padding-left .18s ease; }
+  .cat-card:hover{ padding-left:10px; }
+  .cat-card:hover .cat-title{ color:#BF5A2E; }
+  .cat-title{ transition:color .18s ease; }
+  @media (max-width: 860px){
+    div[style*="padding: 20px 64px"]{ padding:16px 28px !important; }
+    div[style*="padding: 0px 64px"]{ padding:0 28px !important; }
+    div[style*="grid-template-columns: 220px 1fr"]{ grid-template-columns:1fr !important; gap:18px !important; }
+    div[style*="grid-template-columns: repeat(3, 1fr)"]{ grid-template-columns:1fr !important; }
+    div[style*="gap: 38px"]{ gap:18px 20px !important; flex-wrap:wrap !important; }
+    div[data-screen-label="SpokeHero"] h1{ font-size:clamp(34px,9vw,56px) !important; line-height:1.1 !important; }
+    div[data-screen-label="SpokeHero"] > div:first-child{ flex-wrap:wrap !important; gap:14px 20px !important; }
+    div[data-screen-label="SpokeHero"] > div:first-child > div:first-child{ flex:0 0 auto !important; }
+  }
+  @media (max-width: 520px){
+    div[style*="padding: 72px 64px"]{ padding:52px 20px !important; }
+    div[style*="padding: 88px 64px"]{ padding:56px 20px !important; }
+    div[style*="padding: 0px 64px"]{ padding:0 20px !important; }
+    div[style*="padding: 20px 64px"]{ padding:14px 20px !important; }
+  }
+</style>
+<style>
+@media (max-width:860px){
+  div[style*="grid-template-columns"]{grid-template-columns:1fr!important;}
+  div[style*="max-width:1400px"]{padding-left:28px!important;padding-right:28px!important;}
+  div[style*="gap:38px"]{gap:16px 20px!important;flex-wrap:wrap!important;}
+  div[style*="align-items:flex-end"]{flex-direction:column!important;align-items:flex-start!important;gap:24px!important;}
+  div[data-screen-label] h1{font-size:clamp(32px,8vw,58px)!important;line-height:1.1!important;}
+}
+@media (max-width:520px){
+  div[style*="max-width:1400px"]{padding-left:20px!important;padding-right:20px!important;}
+}
+</style>
+</head>
+<body>
+<div style="font-family:'Archivo','PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif; color:#3A352F; background:#F4F4F2; -webkit-font-smoothing:antialiased;">
+
+  <div data-screen-label="SpokeHero" style="background:#222222; color:#F6F3EE;">
+    <div style="max-width:1400px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; padding:20px 64px; border-bottom:1px solid #383634;">
+      <a href="Via%20Auster%20-%20Website%20(ZH).html" style="display:flex; align-items:center; gap:13px; text-decoration:none;">
+        <svg width="18" height="34" viewBox="0 0 26 50" fill="none"><polyline points="6,46 6,31 20,17 20,4" stroke="#BF5A2E" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="6" cy="46" r="3.8" fill="#BF5A2E"/><circle cx="20" cy="4" r="3.8" fill="#BF5A2E"/></svg>
+        <div style="font-size:16px; font-weight:700; letter-spacing:0.04em; color:#F6F3EE;">VIA AUSTER</div>
+      </a>
+      <div style="display:flex; align-items:center; gap:38px; font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:13px; letter-spacing:0.06em; color:#9A938A;">
+        <a href="Via%20Auster%20-%20Website%20(ZH).html" style="text-decoration:none;">首页</a>
+        <a href="Via%20Auster%20-%20Capabilities%20(ZH).html" style="text-decoration:none; color:#F6F3EE;">解决方案</a>
+        <a href="Via%20Auster%20-%20Experience%20(ZH).html" style="text-decoration:none;">经验</a>
+        <a href="Via%20Auster%20-%20Contact%20(ZH).html" style="text-decoration:none;">联系</a>
+        <span style="display:inline-flex; gap:8px; padding-left:18px; border-left:1px solid #383634; font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.06em;"><a href="Via%20Auster%20-%20Capability%20-%20Smart-Building.html" style="text-decoration:none; color:#9A938A;">EN</a><span style="color:#BF5A2E;">中文</span></span>
+      </div>
+    </div>
+    <div style="max-width:1400px; margin:0 auto; padding:0 64px;">
+      <div style="padding:64px 0 72px;">
+        <a href="Via%20Auster%20-%20Capabilities%20(ZH).html" style="font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:13px; letter-spacing:0.08em; color:#9A938A; text-decoration:none;">&larr; 解决方案</a>
+        <div style="font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:16px; font-weight:500; letter-spacing:0.16em; color:#BF5A2E; margin:36px 0 0;">智慧建筑与酒店</div>
+        <h1 style="margin:24px 0 36px; font-size:clamp(40px,5.4vw,78px); line-height:1.12; font-weight:500; letter-spacing:-0.02em; color:#F6F3EE; max-width:18ch;">智慧建筑背后的各类系统。</h1>
+        <p style="margin:0; font-size:19px; line-height:1.75; color:#C9C2B8; max-width:48ch;">为客房配齐的硬件——直接向制造它的厂商采购，达到酒店级的标准，并满足整栋建筑的规模需求。</p>
+      </div>
+    </div>
+  </div>
+
+  <div style="max-width:1400px; margin:0 auto; padding:72px 64px; border-bottom:1px solid #E0DDD6;">
+    <div style="display:grid; grid-template-columns:220px 1fr; gap:56px; align-items:baseline;">
+      <div style="font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:14px; letter-spacing:0.1em; color:#BF5A2E;">核心理念</div>
+      <div>
+        <p style="margin:0; font-size:clamp(23px,2.6vw,32px); line-height:1.5; font-weight:500; letter-spacing:-0.01em; color:#2A251F; max-width:30ch; text-wrap:balance;">一栋建筑由众多房间构成——每一间都装着您需要采购的部件。</p>
+        <p style="margin:28px 0 0; font-size:17px; line-height:1.75; color:#6F6860; max-width:54ch;">灯具、传感器、门锁、控制器、机箱：一间房的硬件，乘以整栋楼的每一间——而每一件，都是直接采购的机会。</p>
+      </div>
+    </div>
+  </div>
+
+  <div style="max-width:1400px; margin:0 auto; padding:72px 64px; border-bottom:1px solid #E0DDD6;">
+    <div style="font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:14px; letter-spacing:0.1em; color:#BF5A2E; margin-bottom:48px;">我们采购什么</div>
+    <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:48px;">
+      <a class="cat-card" href="Via%20Auster%20-%20Smart%20Building%20-%20Lighting%20and%20Circadian%20(ZH).html" style="border-top:2px solid #BF5A2E; padding-top:22px;">
+        <div class="cat-title" style="font-size:20px; font-weight:600; letter-spacing:-0.01em; color:#2A251F; margin-bottom:14px;">照明与律动控制 &rarr;</div>
+        <p style="margin:0; font-size:16px; line-height:1.7; color:#6F6860;">可调照明，随一天时段变换色温与亮度，以场景而非开关来设定。</p>
+      </a>
+      <a class="cat-card" href="Via%20Auster%20-%20Smart%20Building%20-%20Climate%20and%20Air%20(ZH).html" style="border-top:2px solid #BF5A2E; padding-top:22px;">
+        <div class="cat-title" style="font-size:20px; font-weight:600; letter-spacing:-0.01em; color:#2A251F; margin-bottom:14px;">温控与空气 &rarr;</div>
+        <p style="margin:0; font-size:16px; line-height:1.7; color:#6F6860;">智能温控与空气质量感知，自动保持舒适并净化空气。</p>
+      </a>
+      <a class="cat-card" href="Via%20Auster%20-%20Smart%20Building%20-%20Smart%20Bathroom%20and%20Mirrors%20(ZH).html" style="border-top:2px solid #BF5A2E; padding-top:22px;">
+        <div class="cat-title" style="font-size:20px; font-weight:600; letter-spacing:-0.01em; color:#2A251F; margin-bottom:14px;">智能卫浴与镜子 &rarr;</div>
+        <p style="margin:0; font-size:16px; line-height:1.7; color:#6F6860;">集成照明、除雾与显示的智能镜，按房间尺寸与饰面定制。</p>
+      </a>
+      <a class="cat-card" href="Via%20Auster%20-%20Smart%20Building%20-%20In-Room%20Controls%20(ZH).html" style="border-top:2px solid #BF5A2E; padding-top:22px;">
+        <div class="cat-title" style="font-size:20px; font-weight:600; letter-spacing:-0.01em; color:#2A251F; margin-bottom:14px;">客房控制 &rarr;</div>
+        <p style="margin:0; font-size:16px; line-height:1.7; color:#6F6860;">宾客触碰的按键面板、控制屏与温控器，按您的品牌定制。</p>
+      </a>
+      <a class="cat-card" href="Via%20Auster%20-%20Smart%20Building%20-%20Locks%20and%20Access%20(ZH).html" style="border-top:2px solid #BF5A2E; padding-top:22px;">
+        <div class="cat-title" style="font-size:20px; font-weight:600; letter-spacing:-0.01em; color:#2A251F; margin-bottom:14px;">门锁与门禁 &rarr;</div>
+        <p style="margin:0; font-size:16px; line-height:1.7; color:#6F6860;">无钥匙与手机钥匙进入，含凭证管理，适用于客房与公共区域。</p>
+      </a>
+      <a class="cat-card" href="Via%20Auster%20-%20Smart%20Building%20-%20Custom%20Enclosures%20(ZH).html" style="border-top:2px solid #BF5A2E; padding-top:22px;">
+        <div class="cat-title" style="font-size:20px; font-weight:600; letter-spacing:-0.01em; color:#2A251F; margin-bottom:14px;">定制预接线机箱 &rarr;</div>
+        <p style="margin:0; font-size:16px; line-height:1.7; color:#6F6860;">出厂前已按您的规格制造并接线，到场只需安装，无需组装。</p>
+      </a>
+    </div>
+    <p style="margin:56px 0 0; font-size:17px; line-height:1.75; color:#6F6860; max-width:56ch;">由一个客房管理层贯穿其间，向运营方报告入住、能耗与状态，让以上各部分作为一个系统协同运作，而非各自为政。</p>
+  </div>
+
+  <div style="max-width:1400px; margin:0 auto; padding:72px 64px; border-bottom:1px solid #E0DDD6;">
+    <div style="display:grid; grid-template-columns:220px 1fr; gap:56px; align-items:baseline;">
+      <div style="font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:14px; letter-spacing:0.1em; color:#BF5A2E;">背后的平台</div>
+      <div>
+        <p style="margin:0; font-size:clamp(22px,2.4vw,30px); line-height:1.5; font-weight:500; letter-spacing:-0.01em; color:#2A251F; max-width:38ch; text-wrap:balance;">我们的制造伙伴大规模打造整套智能客房系统——正是部署于国际酒店与管理式居住项目的同款平台。</p>
+        <p style="margin:28px 0 0; font-size:17px; line-height:1.75; color:#6F6860; max-width:54ch;">通过 Via Auster 直接触及，并按您的建筑定制，而非作为固定套餐出售——免去常规渠道的距离、层级与交期。</p>
+      </div>
+    </div>
+  </div>
+
+  <div style="background:#222222; color:#F6F3EE;">
+    <div style="max-width:1400px; margin:0 auto; padding:88px 64px;">
+      <div style="display:grid; grid-template-columns:220px 1fr; gap:56px;">
+        <div style="font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:13px; letter-spacing:0.1em; color:#BF5A2E;">&mdash;<br><span style="color:#F6F3EE;">带着您的建筑来</span></div>
+        <div>
+          <p style="margin:0 0 44px; font-size:clamp(23px,3vw,36px); line-height:1.45; font-weight:500; letter-spacing:-0.01em; max-width:24ch; color:#F6F3EE; text-wrap:balance;">要大规模配置客房？告诉我们这栋建筑，我们来梳理所需系统。</p>
+          <div style="display:flex; gap:40px; flex-wrap:wrap; align-items:center;">
+            <a href="Via%20Auster%20-%20Website%20(ZH).html#contact" style="display:inline-block; font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:14px; letter-spacing:0.04em; color:#F6F3EE; text-decoration:none; border-bottom:2px solid #BF5A2E; padding-bottom:6px;">开始对话 &rarr;</a>
+            <a href="Via%20Auster%20-%20Capabilities%20(ZH).html" style="display:inline-block; font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:14px; letter-spacing:0.04em; color:#9A938A; text-decoration:none;">全部解决方案</a>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:40px; margin-top:64px; padding-top:32px; border-top:1px solid #383634;">
+        <div style="display:flex; align-items:flex-start; gap:13px;">
+          <svg width="16" height="31" viewBox="0 0 26 50" fill="none"><polyline points="6,46 6,31 20,17 20,4" stroke="#BF5A2E" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="6" cy="46" r="3.8" fill="#BF5A2E"/><circle cx="20" cy="4" r="3.8" fill="#BF5A2E"/></svg>
+          <div>
+            <div style="font-size:14px; font-weight:700; letter-spacing:0.04em;">VIA AUSTER</div>
+            <div style="font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:12px; color:#9A938A; margin-top:3px;">Via Auster — 南向之道</div>
+          </div>
+        </div>
+        <div style="font-family:'JetBrains Mono','PingFang SC','Microsoft YaHei','Noto Sans SC',monospace; font-size:12px; letter-spacing:0.04em; color:#9A938A; text-align:right;">根植美国南方<br>制造于中国南方</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
